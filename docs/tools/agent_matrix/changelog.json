@@ -1,6 +1,17 @@
 {
-  "entry_count": 2052,
+  "entry_count": 2053,
   "entries": [
+    {
+      "date": "2026-12-21",
+      "commit": "2c6d879",
+      "title": "fix(matrix): update Codex release evidence",
+      "items": [
+        {
+          "summary": "OpenAI Codex CLI: Latest Major Update updated to Dec '26",
+          "target": "cell-codex-cli-latest-major-update"
+        }
+      ]
+    },
     {
       "date": "2026-10-19",
       "commit": "0d51bd9",
