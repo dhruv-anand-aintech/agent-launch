@@ -1,6 +1,6 @@
 # Coding Agent Feature Matrix
 > Compare 40 coding agents, CLIs, and IDEs across features.
-> https://compare.ainorthstar.tech | Updated 2026-10-19
+> https://compare.ainorthstar.tech | Updated 2026-12-21
 
 Agent                   Rel    FF     Fre   NoA   Oth   Rul   Skl   Hks   MCP   Cmd   Gol   Sub   Mon   Trn   Mod   App   San   Res   Con   Hdl   Fmt   Sta   Tel   Hst  BYOM
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -253,7 +253,7 @@ FF = Form factor (CLI/IDE/Ext/SDK/Web)
 - Website: https://openai.com/codex/
 - Form factor: CLI, Extension, SDK, Web, Mac App
 - Released: Apr '25
-- Latest update: Oct '26
+- Latest update: Dec '26
 - Some Free Usage: full - Codex pricing documents limited access included on the ChatGPT Free plan.
 - No Account Required: blank
 - Can Use Other Subscriptions: full - Codex CLI can authenticate with a ChatGPT plan instead of only an API key flow.

@@ -54,7 +54,7 @@ Form factor values are deliberately strict: each value should have a concrete pe
 | MiMo Code | CLI, IDE, Extension | Jun '26 | Sep '26 | full | full | full | full | full | partial | full | partial | full | none | full |
 | Muse Code | CLI | Aug '26 | Sep '26 | unknown | none | none | full | full | partial | full | unknown | unknown | none | partial |
 | OpenAI Agents API | SDK, Hosted Agent | Sep '26 | Sep '26 | none | none | none | partial | full | full | full | full | full | full | none |
-| OpenAI Codex CLI | CLI, Extension, SDK, Web, Mac App | Apr '25 | Oct '26 | full |  | full | full | full | partial | full | full | full | full | full |
+| OpenAI Codex CLI | CLI, Extension, SDK, Web, Mac App | Apr '25 | Dec '26 | full |  | full | full | full | partial | full | full | full | full | full |
 | OpenCode | CLI, Extension, SDK, Mac App | 2025 | Oct '26 | full | full | full | full | full | partial | full | full | full | none | full |
 | OpenHands | CLI, IDE, Web, Docker, Hosted Agent | Mar '24 | Oct '26 | full | full | full | full | full | none | full | full | full | full | full |
 | Pi | CLI, SDK | May '26 | Oct '26 |  | full | full | full | full | none | full | full | full | none | full |

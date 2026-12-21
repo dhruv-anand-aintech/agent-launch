@@ -1243,10 +1243,10 @@
       "sort_date": "2025-04-01"
     },
     "latest_major_update": {
-      "value": "Oct '26",
-      "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.163.0#source:~:text=Open%20%60%2Fconfig%60%20to%20search%20preferences",
-      "comment": "Codex CLI rust-v0.163.0 shipped October 15, 2026 with searchable live configuration, immediate steering and interruption, configurable leader keys, managed daemon restarts, parallel read-only tool calls, restored resume permissions, and network-proxy hardening.",
-      "sort_date": "2026-10-15"
+      "value": "Dec '26",
+      "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0#new-features:~:text=Pin%20Cloud%20tasks",
+      "comment": "Codex CLI 0.179.0 released December 17, 2026 with cloud task pinning, transcript selection improvements, and MCP login completion. Reviewed December 21, 2026.",
+      "sort_date": "2026-12-17"
     },
     "rules": {
       "support": "full",
